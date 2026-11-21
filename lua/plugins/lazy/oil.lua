@@ -12,6 +12,7 @@ return {
 
     vim.keymap.set('n', '-', '<CMD>Oil<CR>', { desc = 'Open parent directory' })
 
-    -- Use CTRL+p show a preview of the file
+    -- Use "CTRL+p" to show a preview of the file
+    -- Use "g." to show hidden files
   end,
 }
