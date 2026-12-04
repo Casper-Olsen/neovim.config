@@ -4,7 +4,8 @@ return {
     commit = '3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0',
     config = function()
       vim.keymap.set('n', '<leader>gs', '<cmd>Git<CR>', { desc = '[G]it [S]tatus' })
-      vim.keymap.set('n', '<leader>gx', '<cmd>Git push<CR>', { desc = '[G]it [P]ush' })
+      vim.keymap.set('n', '<leader>gx', '<cmd>Git push<CR>', { desc = 'Git Push' })
+      vim.keymap.set('n', '<leader>gX', '<cmd>Git push --force-with-lease<CR>', { desc = 'Git Push --force-with-lease' })
 
       vim.keymap.set('n', '<leader>gm', '<cmd>Gvdiffsplit!<CR>', { desc = '[G]it 3-way [M]erge' })
 
